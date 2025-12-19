@@ -41,12 +41,16 @@
 
 - **IAddItem<TAggregate>** - добавление сущностей
 - **IAddItemAsync<TAggregate>** - добавление сущностей асинхронно
+- **IAddRangeItems<TAggregate>** - добавление списка сущностей
+- **IAddRangeItemsAsync<TAggregate>** - добавлене списка сущностей асинхронно
 - **IGetItem<TAggregate, TKey>** - получение сущностей
-- **IGetItemAsync<TAggregate, TKey> - получение сущностей асинхронно
+- **IGetItemAsync<TAggregate, TKey>** - получение сущностей асинхронно
 - **IUpdateItem<TAggregate>** - обновление 
 - **IUpdateItemAsync<TAggregate>** - обновление сущностей асинхронно
 - **IDeleteItem<TAggregate>** - удаление сущностей
 - **IDeleteItemAsync<TAggregate>** - удаление сущностей асинхронно
+- **IDeleteRangeItems<TAggregate>** - удаление списка сущностей
+- **IDeleteRangeItemsAsync<TAggregate>** - удаление списка сущностей асинхронно
 - **IUnitOfWork** - Unit of Work паттерн
 
 ## Использование

@@ -6,7 +6,7 @@ namespace DT.Kernel
     /// Корень аггрегата
     /// </summary>
     /// <typeparam name="TKey">Тип идентификатора</typeparam>
-    public abstract class AggregateRoot<TKey> :Entity<TKey>, IAggregateRoot 
+    public abstract class AggregateRoot<TKey> : Entity<TKey>, IAggregateRoot 
         where TKey : notnull
     {
         /// <summary>
