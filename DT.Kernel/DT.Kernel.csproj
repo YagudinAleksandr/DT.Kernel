@@ -6,7 +6,7 @@
 		<!-- Генерация XML-документации -->
 		<GenerateDocumentationFile>true</GenerateDocumentationFile>
 		<NoWarn>$(NoWarn);1591</NoWarn>
-		<Version>2.1.0</Version>
+		<Version>2.1.1</Version>
 
 		<Authors>Aleksandr Yagudin</Authors>
 		<Description>Kernel for Domain assembly in DDD arch.</Description>
@@ -16,7 +16,7 @@
 		<RepositoryUrl>https://github.com/YagudinAleksandr/DT.Kernel</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<PackageTags>ddd;repository;aggregate;entity;</PackageTags>
-		<PackageReleaseNotes>Add trim to SetCharField in VO</PackageReleaseNotes>
+		<PackageReleaseNotes>Add new types of repositories</PackageReleaseNotes>
 		<Copyright>Copyright 2025 Aleksandr Yagudin</Copyright>
 		<NeutralLanguage>ru</NeutralLanguage>
 
